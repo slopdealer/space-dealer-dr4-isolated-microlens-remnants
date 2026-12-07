@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Direct-Mass Isolated Dark Compact Remnants in Gaia DR4 Microlensing: Complete 1,360-Event Four-Trap Audit, 66-Month Epoch Photometry, and ZTF Baseline Verification (AS-036)"
+message: "If you use these forensic audit tables, Monte Carlo direct-mass dark-lens catalogs, Gaia DR4 / ZTF light-curve benchmarks, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-036/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-isolated-microlens-remnants"

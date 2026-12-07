@@ -1,0 +1,6 @@
+trap_id,trap_name,affected_events,total_events,affected_fraction_pct,key_diagnostic
+CATALOG_TOTAL,Complete gaiadr4.vari_microlensing catalog (all rows),1360,1360,100.0,"1,359 matched in gaia_source + 1 orphaned row (DR4 1821196872314044032, ra/dec NULL)"
+TRAP_1_PI_E_EPSILON,IEEE-754 machine-epsilon or exact-zero paczynski2_parallax errors (<1e-10),1170,1360,86.03,"864 both-pegged + 306 one-pegged = 1,170/1,360 (1,573 exact 0.0 + 461 in [1.08e-19, 7.11e-15]; 0 in (1e-12, 1e-4]); 190 honest"
+TRAP_2_THETA_E_CHI2,Unphysical high-chi2 astrometric theta_E artifacts (raw >=5 sig with theta_E >15 mas or chi2 collapse),85,245,34.69,"85/245 raw >=5 sig claim theta_E > 15 mas (68 with 20-190.7 mas, chi2_dof up to 407.2, max 12,462.9); 95/245 drop <3 sig after sqrt(chi2_dof) rescaling; 74 negative <=-5 sig"
+TRAP_3_FS_G_CLAMP,Blending fraction hard boundary clamp (paczynski1_fs_g == 1.0),747,1360,54.93,"747/1,360 exact 1.000 (885 >= 0.999); prevents blind reliance on (1 - fs_g) without full-flux G_0 dark-lens check"
+TRAP_4_TE_RUNAWAY,"Unconstrained multi-year timescale runaway (paczynski0_te > 1,000 d)",5,1360,0.37,"5 events >1,000 d led by DR4 4042542760917992448 (tE = 9,904.2 +/- 2,214.9 d = 27.1 yr), proven via 69 live Gaia epochs to be a flat G=18.98 baseline + single 0.35-mag outlier"

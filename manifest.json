@@ -1,0 +1,70 @@
+{
+  "study_id": "AS-036",
+  "title": "Direct-Mass Isolated Dark Compact Remnants in Gaia DR4 Microlensing: Complete 1,360-Event Four-Trap Audit, 66-Month Epoch Photometry, and ZTF Baseline Verification",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "created_utc": "2026-12-07T16:58:09Z",
+  "line_endings": "LF",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2831,
+      "sha256": "870f362ea42ca7bd30f90a9e5388044984747c75b70214eca0dc6f83644eac3e"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 743,
+      "sha256": "d8f3073df94bdbc78e17971b42e5f76dc596d738d5af9d9fdecea8a2702bafe4"
+    },
+    {
+      "path": "figures/fig1_microlens_trap_and_direct_mass_plane.png",
+      "bytes": 1110516,
+      "sha256": "8fd75618c895b04b52195a99313c6325dbd5356e7ffe431b3ff51001983c88a7"
+    },
+    {
+      "path": "figures/fig2_live_gaia_epoch_and_ztf_microlens_curves.png",
+      "bytes": 1284916,
+      "sha256": "4994e49e69fce1ae44d9f85cdc5972880abfe9a488385a757aa9fdf26dc8b239"
+    },
+    {
+      "path": "figures/gold12_microlens_cutout_sheet.png",
+      "bytes": 2216625,
+      "sha256": "f720d454085a355cbf381cb0da7816bd5e5c2daa6eb0f9c7d38e5ed53430b887"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5691,
+      "sha256": "2c22998dd8c8fbdcaf0ff428d89316970fc80d2d8346e97c9855a1f3d78263f6"
+    },
+    {
+      "path": "tables/as036_direct_mass_and_long_te_candidates.csv",
+      "bytes": 24196,
+      "sha256": "98a1fea754a98748834df0b3ac3affc3b72e10b5132a94b1c7d0dfd53d0e3956"
+    },
+    {
+      "path": "tables/as036_microlens_1360_complete_audit.csv",
+      "bytes": 654776,
+      "sha256": "56ec27ba41ba10a921c191ff039ec6d27769a78f357f0ed562ac657a9ff4d688"
+    },
+    {
+      "path": "tables/as036_pipeline_trap_summary.csv",
+      "bytes": 1298,
+      "sha256": "05862cc0fb422f8e6dba61694eb0bd6490ed77ad5a6fb0e75d1ca1fa278fbf00"
+    },
+    {
+      "path": "tables/gold12_isolated_microlens_remnants.csv",
+      "bytes": 10558,
+      "sha256": "e173e54bb2a5832f9aa4c9311632e90a094f49448c57e2a9c0fcb9d7b003033e"
+    },
+    {
+      "path": "verify_as036.py",
+      "bytes": 14208,
+      "sha256": "e468af5c45dacfe2a7c47cfabdb0ec12cb419e87bbbd151e43e120ffad390c39"
+    }
+  ]
+}
