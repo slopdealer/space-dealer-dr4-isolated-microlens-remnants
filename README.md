@@ -5,6 +5,8 @@
 **Paper URL:** `https://slopdealer.com/research/papers/as-036/`  
 **License:** MIT
 
+> **Correction notice (9 December 2026).** 2 objects are relabelled after a SIMBAD re-check; 5 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-036**: a complete all-sky forensic audit of all **1,360** entries in Gaia Data Release 4 `gaiadr4.vari_microlensing` (`1,359` `gaia_source` matches plus `1` orphaned source `DR4 1821196872314044032`), quantifying four systematic pipeline traps, delivering a `10,000`-draw Monte Carlo direct-mass dark compact remnant census (`N = 50` clean direct-mass lenses; `N = 79` union with long-`t_E >= 150 d` events), blindly validating the mass pipeline against published interferometric benchmark **`Gaia19bld`** (`DR4 5860179620698137600`, Rybicki et al. 2022; Cassan et al. 2022), and vetting our **Gold 12** portfolio with live 66-month ESA Gaia DR4 `EPOCH_PHOTOMETRY`, live IRSA ZTF DR23 multi-band light curves, IRSA Schlafly & Finkbeiner (2011) extinction, NASA HEASARC VSX/eRASS1 cross-matches, and `30" x 30"` optical sky cutouts.
@@ -46,3 +48,20 @@ python verify_as036.py
 ```
 
 Expected result: `SUMMARY: 16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 2 objects with a specific SIMBAD type or at least five references: **2** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries. 5 objects presented in this study were also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `5860179620698137600` | Gaia19bld (DR4 5860179620698137600) | AT 2019dqb | transient event | 13 | **Known Object (Independent Recovery).** Already in the literature as microlensing event Gaia19bld with VLTI lens mass (SIMBAD: AT 2019dqb, 13 references). This row is an independent recovery, not a new discovery. |
+| `4061439448723558016` | Gaia DR4 4061439448723558016 | SN 2018auz | supernova | 2 | **Known Object (Independent Recovery).** Already in the literature as microlensing event (also classified SN 2018auz) in Spitzer dark-remnant sample (SIMBAD: SN 2018auz, 2 references). This row is an independent recovery, not a new discovery. |
+
+Objects also reported in an earlier study of this programme:
+
+- `4042542760917992448`: first reported in AS-013 (https://slopdealer.com/research/papers/as-013/).
+- `4258018933600303616`: first reported in AS-013 (https://slopdealer.com/research/papers/as-013/).
+- `4311179908525129088`: first reported in AS-013 (https://slopdealer.com/research/papers/as-013/).
+- `5944287514233111296`: first reported in AS-013 (https://slopdealer.com/research/papers/as-013/).
+- `5995134605563805056`: first reported in AS-013 (https://slopdealer.com/research/papers/as-013/).

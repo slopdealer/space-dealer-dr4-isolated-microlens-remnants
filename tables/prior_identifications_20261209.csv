@@ -1,0 +1,8 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+5860179620698137600,Gaia19bld (DR4 5860179620698137600),AT 2019dqb,transient event,13,0.06,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as microlensing event Gaia19bld with VLTI lens mass (SIMBAD: AT 2019dqb, 13 references). This row is an independent recovery, not a new discovery.",,
+4061439448723558016,Gaia DR4 4061439448723558016,SN 2018auz,supernova,2,0.09,Gold Discovery,Known Object (Independent Recovery),"Already in the literature as microlensing event (also classified SN 2018auz) in Spitzer dark-remnant sample (SIMBAD: SN 2018auz, 2 references). This row is an independent recovery, not a new discovery.",,
+4042542760917992448,,,,,,,,,,AS-013
+4258018933600303616,,,,,,,,,,AS-013
+4311179908525129088,,,,,,,,,,AS-013
+5944287514233111296,,,,,,,,,,AS-013
+5995134605563805056,,,,,,,,,,AS-013
