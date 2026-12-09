@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Direct-Mass Isolated Dark Compact Remnants in Gaia DR4 Microlensing: Complete 1,360-Event Four-Trap Audit, 66-Month Epoch Photometry, and ZTF Baseline Verification (AS-036)"
+title: "Lens Masses for Long Gaia DR4 Microlensing Events: A Four-Trap Audit of All 1,360 Events, with Epoch-Photometry and ZTF Checks (AS-036)"
 message: "If you use these forensic audit tables, Monte Carlo direct-mass dark-lens catalogs, Gaia DR4 / ZTF light-curve benchmarks, or verification scripts, please cite this study."
 type: dataset
 authors:

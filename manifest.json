@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2831,
-      "sha256": "870f362ea42ca7bd30f90a9e5388044984747c75b70214eca0dc6f83644eac3e"
+      "bytes": 2784,
+      "sha256": "c5707259e7b8c6f0997aa1ca04d0346eaa8104a5e9a8db9e3a69e38e92d4574a"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 743,
-      "sha256": "d8f3073df94bdbc78e17971b42e5f76dc596d738d5af9d9fdecea8a2702bafe4"
+      "bytes": 706,
+      "sha256": "5156570f74e71c734cf0a451b1faa299ec040693341b04c8317207d12890b780"
     },
     {
       "path": "figures/fig1_microlens_trap_and_direct_mass_plane.png",
@@ -38,8 +38,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8244,
-      "sha256": "f442ccf77fa3ea0bb0402a4cdc1af8d98fbbce0c356dbf23920784c0a8b6f552"
+      "bytes": 9024,
+      "sha256": "0b72af1bbb7d0e7dea3c79c93b38a542e4728d97009a2ba2c1c7c94e57cbdfa9"
     },
     {
       "path": "tables/as036_direct_mass_and_long_te_candidates.csv",
