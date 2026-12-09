@@ -8,13 +8,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2784,
-      "sha256": "c5707259e7b8c6f0997aa1ca04d0346eaa8104a5e9a8db9e3a69e38e92d4574a"
+      "bytes": 2038,
+      "sha256": "bb80377bafea42034ecf1cc7dc508e9d730020cb505dbec786cafa6616d0c2aa"
     },
     {
       "path": "CITATION.cff",
       "bytes": 706,
-      "sha256": "5156570f74e71c734cf0a451b1faa299ec040693341b04c8317207d12890b780"
+      "sha256": "e892443f6e477fa6324a547715a65a197cba6c2d33c93ebd9d6416088db89924"
     },
     {
       "path": "figures/fig1_microlens_trap_and_direct_mass_plane.png",
