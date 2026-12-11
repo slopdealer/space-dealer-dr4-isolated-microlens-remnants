@@ -4,17 +4,17 @@
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "created_utc": "2026-12-07T16:58:09Z",
   "line_endings": "LF",
-  "file_count": 12,
+  "file_count": 13,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2049,
-      "sha256": "1339500eacdbe7c174232d4968494336810ecc12127b9137a0856efa1a45e4bd"
+      "bytes": 1948,
+      "sha256": "62e575fae19307468582ede817c5e2fe36e72c646e0b96d26c750ce713256168"
     },
     {
       "path": "CITATION.cff",
       "bytes": 706,
-      "sha256": "293e54265c9f1d9b3d6f0d856fb9abe3fa7f5ef09adb64121874eccf3af02698"
+      "sha256": "4d0cf079dc7087f49793a5c261a03153b4c72163b199f6596b5a8f5247ab6ba0"
     },
     {
       "path": "figures/fig1_microlens_trap_and_direct_mass_plane.png",
@@ -65,6 +65,11 @@
       "path": "verify_as036.py",
       "bytes": 14284,
       "sha256": "9a2aca8f0114821927786d2acf27dfcd30f4cd2266bae3583c8f3e781e7d116b"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 437,
+      "sha256": "96dc487d33f8b026b7678a92961bc3d48c2a2b4ffd39fd2c727bcebbc10fd5d3"
     }
   ]
 }
