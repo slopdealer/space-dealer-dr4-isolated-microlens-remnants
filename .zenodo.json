@@ -1,7 +1,7 @@
 {
   "title": "Lens Masses for Long Gaia DR4 Microlensing Events: A Four-Trap Audit of All 1,360 Events, with Epoch-Photometry and ZTF Checks (AS-036)",
   "upload_type": "dataset",
-  "description": "Audits all 1,360 rows of Gaia DR4's microlensing table and quantifies four fitting problems: 1,170 events (86%) with parallax errors pegged at zero, 85 of 245 raw Einstein-radius detections that are unphysically large, 747 blend fractions clamped at 1.0, and 5 runaway timescales over 1,000 days. Direct masses for 50 clean events recover the benchmark Gaia19bld within 1.1 sigma of its interferometric mass (0.91 against 1.147 solar masses). The featured long events were already flagged as microlensing by OGLE, Gaia alerts, Gaia DR3 or this programme's AS-013, so what is new is Gaia DR4 lens-mass estimates and ZTF baseline checks. DR4 4042386316815947648 (about 2.0 solar masses, dark probability 0.91) remains the leading dark-remnant candidate, while Gaia18cbf's black-hole mass rests on a parallax below 2 sigma and for three other lenses an ordinary star fits as well as a remnant. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-036/",
+  "description": "Audits all 1,360 rows of Gaia DR4's microlensing table and quantifies four fitting problems: 1,170 events (86%) with parallax errors pegged at zero, 85 of 245 raw Einstein-radius detections that are unphysically large, 747 blend fractions clamped at 1.0, and 5 runaway timescales over 1,000 days. Direct masses for 50 clean events recover the benchmark Gaia19bld within 1.1 sigma of its interferometric mass (0.91 against 1.147 solar masses). The featured long events were already flagged as microlensing by OGLE, Gaia alerts, Gaia DR3 or this programme's AS-013, so what is new is Gaia DR4 lens-mass estimates and ZTF baseline checks. DR4 4042386316815947648 (about 2.0 solar masses, dark probability 0.91) remains the leading dark-remnant candidate, while Gaia18cbf's black-hole mass rests on a parallax below 2 sigma and for three other lenses an ordinary star fits as well as a remnant. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-036/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -30,5 +30,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }

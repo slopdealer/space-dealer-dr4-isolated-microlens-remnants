@@ -11,6 +11,8 @@
 
 > **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; notes are added for 5 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-036**: a complete all-sky forensic audit of all **1,360** entries in Gaia Data Release 4 `gaiadr4.vari_microlensing` (`1,359` `gaia_source` matches plus `1` orphaned source `DR4 1821196872314044032`), quantifying four systematic pipeline traps, delivering a `10,000`-draw Monte Carlo direct-mass dark compact remnant census (`N = 50` clean direct-mass lenses; `N = 79` union with long-`t_E >= 150 d` events), blindly validating the mass pipeline against published interferometric benchmark **`Gaia19bld`** (`DR4 5860179620698137600`, Rybicki et al. 2022; Cassan et al. 2022), and vetting our **Gold 12** portfolio with live 66-month ESA Gaia DR4 `EPOCH_PHOTOMETRY`, live IRSA ZTF DR23 multi-band light curves, IRSA Schlafly & Finkbeiner (2011) extinction, NASA HEASARC VSX/eRASS1 cross-matches, and `30" x 30"` optical sky cutouts.
@@ -82,6 +84,16 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `4205736017534832896` | Gaia DR4 4205736017534832896 | Unchanged: Gold Discovery | First reported in AS-013 of this programme and listed in the Gaia DR4 microlensing catalogue (Wyrzykowski et al. 2026). A neighbouring Gaia source lies 1.96 arcsec away (2.14 mag fainter), close enough for blended light to affect this object's photometry. |
 | `4311179908525129088` | Gaia DR4 4311179908525129088 | Unchanged: Gold Discovery | Classified as microlensing in Gaia DR3, first reported in AS-013 and listed in the Gaia DR4 microlensing catalogue (Wyrzykowski et al. 2026); the dark-lens test is inconclusive. A neighbouring Gaia source lies 2.81 arcsec away (2.25 mag fainter), close enough for blended light to affect this object's photometry. |
 | `5932843350525331968` | Gaia DR4 5932843350525331968 | Unchanged: Gold Discovery | Listed in the Gaia DR4 microlensing catalogue (Wyrzykowski et al. 2026). A neighbouring Gaia source lies 1.86 arcsec away (2.94 mag fainter), close enough for blended light to affect this object's photometry. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `4042386316815947648` | Gaia DR4 4042386316815947648 | **Known Object (Independent Recovery)** (was Gold Discovery) | Reported as an isolated dark compact-object lens candidate by Paliwal (2026, Zenodo doi:10.5281/zenodo.24771867, 3 December 2026), before this study was released. Andrews et al. (2026, Zenodo doi:10.5281/zenodo.24982014) later published an independent lens-mass estimate. |
 
 ## Acknowledgements
 
